@@ -1,5 +1,12 @@
 // HTML builders. Pure (string in, string out) so they can be tested without a browser.
 import { usd, pct, age, shortAddr, escapeHtml as h, ukDate } from './format.js';
+
+// Long Tail closes 15 Dec 2026, 23:59 UK (UTC+0 in December).
+export const HACKATHON_DEADLINE = Date.parse('2026-12-15T23:59:00+00:00');
+
+function readingName(label) {
+  return ({ '24 hours': '24-hour', '7 days': '7-day', '30 days': '30-day' })[label] || label;
+}
 import { LEVELS } from './analyze.js';
 import { ALIVE, MIN_SAMPLE, share, headline } from './survival.js';
 
@@ -123,18 +130,33 @@ export function renderSurvival({ cohorts, views, liveNow, errors = [], now = Dat
       <div class="row"><span><b>Real liquidity</b> means at least ${usd(ALIVE.minLiquidity, { compact: false })} sitting in its pools. Abandoned starter curves often still show about $2,000, so we set the bar higher.</span></div>
       <div class="row"><span><b>Launchpad</b> is the DEX where the token's first pool opened, as CoinGecko labels it. Groups under ${MIN_SAMPLE} tokens show "too few to say".</span></div>
       <div class="row"><span>${cohorts.length} saved cohort${cohorts.length === 1 ? '' : 's'}, ${total} launches in total. ${cohorts.map((c) => `${h(c.id)}: ${c.pools.length} launches, saved ${ukDate(Date.parse(c.captured_at))}${c.note ? ` (${h(c.note)})` : ''}`).join(' · ')}</span></div>
-      <div class="row"><span>CoinGecko's free API only lists the newest few hundred pools, so a 7- or 30-day reading needs a cohort saved 7 or 30 days earlier. Readings fill in as cohorts age.</span></div>
+      <div class="row"><span>CoinGecko's free API only lists the newest few hundred pools, so a 7- or 30-day reading needs a cohort saved 7 or 30 days earlier. The 24-hour and 7-day readings fill in as the first saved cohort ages. ${deadlineNote(views)}</span></div>
     </div>
   </article>
   ${errors.length ? `<article class="card wide"><h2>What we could not check</h2>${errors.map((e) => `<p>${h(e)}</p>`).join('')}</article>` : ''}
   </div>`;
 }
 
+function afterDeadline(v) {
+  return Boolean(v.nextDue && v.nextDue > HACKATHON_DEADLINE);
+}
+
+function deadlineNote(views) {
+  const late = views.filter((v) => !v.reached && afterDeadline(v));
+  if (!late.length) return '';
+  return late.map((v) => `The first ${readingName(v.label)} reading is due ${ukDate(v.nextDue)}, after the 15 Dec 2026 entry deadline, so it cannot be shown before then.`).join(' ');
+}
+
 function milestoneCard(v) {
   if (!v.reached) {
+    const late = afterDeadline(v);
+    const due = v.nextDue ? `Due ${ukDate(v.nextDue)}` : 'No cohort yet';
+    const sub = late
+      ? `The first ${readingName(v.label)} reading is due later, after the 15 Dec 2026 entry deadline, so it cannot be shown before then.`
+      : (v.nextDue ? 'Not reached yet. The page fills this in when the first saved cohort is old enough.' : '');
     return `<article class="card third milestone" aria-label="After ${v.label}"><div class="lab">After ${v.label}</div>
-      <div class="pending">${v.nextDue ? `Due ${ukDate(v.nextDue)}` : 'No cohort yet'}</div>
-      <p class="sub">Not reached yet. ${v.nextDue ? 'The page fills this in when the first saved cohort is old enough.' : ''}</p></article>`;
+      <div class="pending">${due}</div>
+      <p class="sub">${sub}</p></article>`;
   }
   const t = v.summary.total;
   const s = share(t.trading, t.n);
@@ -163,6 +185,9 @@ function meaning(views, nowSummary, ageText) {
   if (nowSummary) {
     const t = nowSummary.total;
     lines.unshift(`<p>Just ${ageText} after launch, ${Math.round(share(t.trading, t.n))}% of the newest launches are still trading. Most never get past their first few buyers.</p>`);
+  }
+  for (const v of views.filter((v) => !v.reached && afterDeadline(v))) {
+    lines.push(`<p>The first ${readingName(v.label)} reading is due ${ukDate(v.nextDue)}, after the 15 Dec 2026 entry deadline, so it cannot be shown before then.</p>`);
   }
   lines.push('<p>So when you look at a brand-new token, assume it will probably stop trading soon. Use the token check to see if it has deep liquidity, fixed supply and no freeze power before trusting it.</p>');
   return lines.join('');

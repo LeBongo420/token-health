@@ -66,7 +66,7 @@ export function merge(summaries) {
 // For each milestone, combine every cohort old enough to have reached it.
 // Uses the result recorded at the milestone when there is one; otherwise the live
 // check, but only while the cohort is still close to that age (days..upTo), so a
-// 41-day-old reading is never passed off as a 24-hour one.
+// much later reading is never passed off as a 24-hour one.
 export function milestoneView(cohorts, live, now = Date.now()) {
   return MILESTONES.map((m) => {
     const parts = [];

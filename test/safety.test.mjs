@@ -36,3 +36,15 @@ test('read-only: no signing, sending or wallet code', () => {
     assert.ok(!/sendTransaction|signTransaction|requestAirdrop|window\.solana|phantom/i.test(t), `write/wallet code in ${f}`);
   }
 });
+
+test('only cohorts saved from 3 Dec 2026 onwards are shipped', () => {
+  const dir = join(ROOT, 'cohorts');
+  const idx = JSON.parse(readFileSync(join(dir, 'index.json'), 'utf8'));
+  const names = readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'index.json');
+  assert.deepEqual(idx.cohorts.slice().sort(), names.slice().sort());
+  for (const f of names) {
+    assert.match(f, /^2026-12-/);
+    const c = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    assert.ok(Date.parse(c.captured_at) >= Date.parse('2026-12-01T00:00:00Z'), c.captured_at);
+  }
+});

@@ -21,7 +21,7 @@ Record the screen at 1280 wide, light mode. Speak slowly. Times are a guide.
 **1:35–2:30 — Launch survival**
 1. Click **Launch survival** at the top.
 2. "We save the newest launches from CoinGecko, then check them again later, live in the browser."
-3. Point at the three milestone cards. Read out the 30-day number and its sample size. Read out the *Right now* number.
+3. Point at the three milestone cards. The 24-hour and 7-day cards fill in as the 3 Dec cohort ages (due 4 Dec and 10 Dec). The 30-day card says its first reading is due after the 15 Dec deadline, so it cannot be shown before then. Read out the *Right now* number.
 4. Point at *By launchpad*. "This splits it by launchpad. Small groups say 'too few to say' instead of showing a fake percentage."
 5. Point at *What this means*. "And it explains the result in plain words."
 

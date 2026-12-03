@@ -36,7 +36,7 @@ Of the newest Solana launches, how many are still trading after **24 hours, 7 da
   - **still trading**: at least $1,000 traded in the last 24 hours, across all pools
   - **holding real liquidity**: at least $10,000 in its pools (abandoned starter curves still show about $2,000)
   - **graduated** from the launchpad's starter curve (where CoinGecko reports it)
-- `scripts/snapshot.mjs check` freezes the reading when a cohort reaches 1, 7 or 30 days. A reading only counts for a milestone while the cohort is close to that age, so a 41-day reading is never shown as a 24-hour one.
+- `scripts/snapshot.mjs check` freezes the reading when a cohort reaches 1, 7 or 30 days. A reading only counts for a milestone while the cohort is close to that age, so a much later reading is never shown as a 24-hour one.
 - Groups with fewer than 10 tokens say "too few to say" instead of showing a misleading percentage.
 
 ## Data used
@@ -55,7 +55,7 @@ Of the newest Solana launches, how many are still trading after **24 hours, 7 da
 Base: `https://api.geckoterminal.com/api/v2`. The Solana Foundation's public RPC refuses requests from web pages (HTTP 403), so the browser uses PublicNode first.
 
 ### Known data gaps (shown in the UI, never filled in)
-- CoinGecko's free API lists only the newest ~200 pools (10 pages, about 7 minutes of Solana launches) and cannot list older launches by date. 7- and 30-day survival therefore needs a cohort saved 7 or 30 days earlier. The repo includes a cohort saved on 3 Dec 2026 (7-day reading due 10 Dec) and a small 20-token pilot sample saved on 23 Oct 2026 for an earlier research note, which gives a real 30-day+ reading.
+- CoinGecko's free API lists only the newest ~200 pools (10 pages, about 7 minutes of Solana launches) and cannot list older launches by date. 7- and 30-day survival therefore needs a cohort saved 7 or 30 days earlier. The repo includes a cohort saved on 3 Dec 2026: the 24-hour reading is due 4 Dec and the 7-day reading is due 10 Dec. The first 30-day reading is due 2 Jan 2027, after the 15 Dec entry deadline, so it cannot be shown before then.
 - Pump.fun makes up most new launches, so other launchpads need several cohorts before they pass the 10-token minimum.
 - Holder breakdowns are missing for many brand-new tokens.
 - The sell estimate treats the deepest pool as a standard 50/50 pool. Concentrated-liquidity pools can differ.

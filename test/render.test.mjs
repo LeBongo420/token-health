@@ -54,8 +54,12 @@ test('survival page: small groups say "too few to say", pending milestones show 
   assert.match(html, /Too few to say \(0\/1\)/);
   assert.match(html, /Due 4 Dec 2026/);
   assert.match(html, /Due 10 Dec 2026/);
+  assert.match(html, /Due 2 Jan 2027/);
+  assert.match(html, /The first 30-day reading is due later, after the 15 Dec 2026 entry deadline, so it cannot be shown before then/);
+  assert.ok(!/Due later, after the 15 Dec 2026 entry deadline/.test(html.split('After 24 hours')[1].split('After 30 days')[0]), '24h and 7d cards must not use the after-deadline wording');
   assert.match(html, /25% still trading/);
   assert.match(html, /3 hours after launch, 25%/);
+  assert.ok(!/pilot|23 Oct/.test(html));
 });
 
 test('survival page with no cohorts says how to make one', () => {
