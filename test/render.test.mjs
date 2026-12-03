@@ -72,6 +72,20 @@ test('a real 7-day reading can support a survival conclusion', () => {
   const cohorts = [{ id: 'old', captured_at: new Date(NOW - 8 * 86400000).toISOString(), pools, checks: { '7d': { age_days: 7, summary } } }];
   const html = renderSurvival({ cohorts, views: milestoneView(cohorts, { old: summary }, NOW), liveNow: { old: summary }, now: NOW });
   assert.match(html, /Most never get past their first few buyers/);
+  assert.match(html, /assume it will probably stop trading soon/);
+});
+
+test('a strong 7-day result does not say launches will stop trading soon', () => {
+  const pools = Array.from({ length: 20 }, (_, i) => ({ token: `t${i}`, dex: 'pump-fun', dex_name: 'Pump.fun' }));
+  const states = Object.fromEntries(pools.map((p, i) => [p.token, { reserve: 20000, volume24h: i < 18 ? 5000 : 0, graduated: false }]));
+  const summary = summarize(pools, states);
+  const cohorts = [{ id: 'old', captured_at: new Date(NOW - 8 * 86400000).toISOString(), pools, checks: { '7d': { age_days: 7, summary } } }];
+  const html = renderSurvival({ cohorts, views: milestoneView(cohorts, { old: summary }, NOW), liveNow: { old: summary }, now: NOW });
+  assert.equal(summary.total.trading, 18);
+  assert.match(html, /90% of 20 new launches were still trading after 7 days/);
+  assert.ok(!/assume it will probably stop trading soon/.test(html));
+  assert.ok(!/Most never get past their first few buyers/.test(html));
+  assert.match(html, /After 7 days, 90% of the saved launches were still trading/);
 });
 
 test('survival page with no cohorts says how to make one', () => {

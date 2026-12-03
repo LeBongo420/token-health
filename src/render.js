@@ -180,23 +180,31 @@ function breakdown(title, summary, note) {
   </table></div></article>`;
 }
 
+function longestMatured(views) {
+  const matured = views.filter((v) => v.reached && (v.key === '1d' || v.key === '7d'));
+  return matured.length ? matured[matured.length - 1] : null;
+}
+
 function meaning(views, nowSummary, ageText) {
   const lines = views.filter((v) => v.reached).map((v) => `<p>${h(headline(v))}</p>`);
-  const matured = views.some((v) => v.reached && (v.key === '1d' || v.key === '7d'));
+  const matured = longestMatured(views);
+  const maturedShare = matured ? share(matured.summary.total.trading, matured.summary.total.n) : null;
+  const badSurvival = maturedShare !== null && maturedShare < 50;
   if (nowSummary) {
     const t = nowSummary.total;
     const pctAlive = Math.round(share(t.trading, t.n));
-    let line = `Just ${ageText} after launch, ${pctAlive}% of the newest launches are still trading.`;
-    if (matured && pctAlive < 50) line += ' Most never get past their first few buyers.';
-    lines.unshift(`<p>${h(line)}</p>`);
+    lines.unshift(`<p>Just ${ageText} after launch, ${pctAlive}% of the newest launches are still trading.</p>`);
   }
   for (const v of views.filter((v) => !v.reached && afterDeadline(v))) {
     lines.push(`<p>The first ${readingName(v.label)} reading is due ${ukDate(v.nextDue)}, after the 15 Dec 2026 entry deadline, so it cannot be shown before then.</p>`);
   }
-  if (matured) {
-    lines.push('<p>So when you look at a brand-new token, assume it will probably stop trading soon. Use the token check to see if it has deep liquidity, fixed supply and no freeze power before trusting it.</p>');
+  const check = 'Use the token check to see if a token has deep liquidity, fixed supply and no freeze power before trusting it.';
+  if (badSurvival) {
+    lines.push(`<p>Most never get past their first few buyers. So when you look at a brand-new token, assume it will probably stop trading soon. ${check}</p>`);
+  } else if (matured) {
+    lines.push(`<p>After ${matured.label}, ${Math.round(maturedShare)}% of the saved launches were still trading. ${check}</p>`);
   } else {
-    lines.push('<p>This is how the newest launches look right now, not a 24-hour or 7-day survival reading. Those fill in as the saved launches age. Use the token check to see if a token has deep liquidity, fixed supply and no freeze power before trusting it.</p>');
+    lines.push(`<p>This is how the newest launches look right now, not a 24-hour or 7-day survival reading. Those fill in as the saved launches age. ${check}</p>`);
   }
   return lines.join('');
 }

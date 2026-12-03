@@ -12,7 +12,7 @@ export const LEVELS = {
 export const GRADES = [
   { letter: 'A', min: 85, word: 'Healthy' },
   { letter: 'B', min: 70, word: 'Mostly healthy' },
-  { letter: 'C', min: 55, word: 'Mixed' },
+  { letter: 'C', min: 55, word: 'Some risk' },
   { letter: 'D', min: 40, word: 'Risky' },
   { letter: 'F', min: -Infinity, word: 'High risk' },
 ];
@@ -218,8 +218,10 @@ export function analyze(input) {
   if (checks.some((c) => c.cap)) score = Math.min(score, 54);
   score = Math.max(0, score);
   let g = gradeFor(score);
+  // A Warning caps the grade at C ("Some risk") or lower. Cautions alone still cap at B.
   // Never call a token "Healthy" while a Caution or Warning is on the card.
-  if ((bad.length || warn.length) && g.letter === 'A') g = GRADES.find((x) => x.letter === 'B');
+  if (bad.length && (g.letter === 'A' || g.letter === 'B')) g = GRADES.find((x) => x.letter === 'C');
+  else if (warn.length && g.letter === 'A') g = GRADES.find((x) => x.letter === 'B');
   const issues = [...bad, ...warn].slice(0, 2).map((c) => c.phrase);
   const goods = checks.filter((c) => c.level === 'good').slice(0, 2).map((c) => c.phrase);
   const reason = writeReason(g.letter, issues, goods);

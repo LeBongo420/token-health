@@ -128,10 +128,34 @@ test('top-10 wallets holding 65% is a Caution and the grade is not Healthy', () 
   const r = analyze(healthy({ info: info(65) }));
   assert.equal(r.checks.find((c) => c.id === 'holders').level, 'warn');
   assert.notEqual(r.grade.word, 'Healthy');
-  assert.ok(!String(r.grade.word).includes('Healthy') || r.grade.word === 'Mostly healthy');
   assert.equal(r.grade.letter, 'B');
   assert.equal(r.grade.word, 'Mostly healthy');
   assert.match(r.grade.reason, /top 10 wallets hold 65%/);
+});
+
+test('a single Warning caps the grade at C or lower', () => {
+  const r = analyze(healthy({ mint: mint({ mintAuthority: 'Mint11111111111111111111111111111111111111' }) }));
+  assert.equal(r.checks.find((c) => c.id === 'mint').level, 'bad');
+  assert.deepEqual(r.checks.filter((c) => c.level === 'warn').map((c) => c.id), []);
+  assert.ok(['C', 'D', 'F'].includes(r.grade.letter), r.grade.letter);
+  assert.notEqual(r.grade.word, 'Healthy');
+  assert.notEqual(r.grade.word, 'Mostly healthy');
+  assert.equal(r.grade.letter, 'C');
+  assert.equal(r.grade.word, 'Some risk');
+});
+
+test('a Warning plus a Caution still caps the grade at C or lower', () => {
+  const r = analyze(healthy({
+    mint: mint({ mintAuthority: 'Mint11111111111111111111111111111111111111' }),
+    info: info(65),
+  }));
+  assert.equal(r.checks.find((c) => c.id === 'mint').level, 'bad');
+  assert.equal(r.checks.find((c) => c.id === 'holders').level, 'warn');
+  assert.ok(['C', 'D', 'F'].includes(r.grade.letter), r.grade.letter);
+  assert.notEqual(r.grade.word, 'Healthy');
+  assert.notEqual(r.grade.word, 'Mostly healthy');
+  assert.equal(r.grade.letter, 'C');
+  assert.equal(r.grade.word, 'Some risk');
 });
 
 test('brand-new pools get a caution', () => {
@@ -169,6 +193,7 @@ test('grade bands and reasons', () => {
   assert.equal(gradeFor(100).letter, 'A');
   assert.equal(gradeFor(70).letter, 'B');
   assert.equal(gradeFor(55).letter, 'C');
+  assert.equal(gradeFor(55).word, 'Some risk');
   assert.equal(gradeFor(40).letter, 'D');
   assert.equal(gradeFor(0).letter, 'F');
   assert.equal(writeReason('B', ['the top 10 wallets hold 65%'], ['deep liquidity']), 'Deep liquidity, but the top 10 wallets hold 65%.');

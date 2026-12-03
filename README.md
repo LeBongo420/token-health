@@ -25,7 +25,7 @@ Paste any Solana token mint address. You get:
   - volume far above liquidity (bot-like churn)
   - brand-new or under-a-week-old pools
   - concentrated ownership (top 10 holders), or no holder breakdown yet (a Caution)
-- A grade is only labelled "Healthy" when there are no Warnings or Cautions. A Caution caps the label at "Mostly healthy" (B).
+- A grade is only labelled "Healthy" when there are no Warnings or Cautions. A Caution caps the label at "Mostly healthy" (B). A Warning caps the grade at C or lower, labelled "Some risk" (or "Risky" / "High risk" if the score is lower still).
   - **Solana on-chain checks read live from the token's mint account**: mint authority (can anyone print more?), freeze authority (can anyone freeze wallets?), token program, and risky Token-2022 extensions (permanent delegate, transfer fee, transfer hook, non-transferable, frozen-by-default)
 - **What we could not check**: any missing endpoint or field is listed on the page. Nothing is guessed.
 
