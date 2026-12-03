@@ -1,0 +1,15 @@
+{
+  "name": "token-health",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Solana token health check and launch survival tracker, built on CoinGecko onchain data. Read-only.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "serve": "node scripts/serve.mjs 8080",
+    "screenshots": "node scripts/screenshots.mjs",
+    "snapshot": "node scripts/snapshot.mjs capture",
+    "check-cohorts": "node scripts/snapshot.mjs check"
+  },
+  "license": "UNLICENSED"
+}
