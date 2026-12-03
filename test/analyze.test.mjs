@@ -110,7 +110,28 @@ test('holder concentration bands', () => {
   assert.equal(analyze(healthy({ info: info(90) })).checks.find((c) => c.id === 'holders').level, 'bad');
   assert.equal(analyze(healthy({ info: info(65) })).checks.find((c) => c.id === 'holders').level, 'warn');
   assert.equal(analyze(healthy({ info: info(12) })).checks.find((c) => c.id === 'holders').level, 'good');
-  assert.ok(analyze(healthy({ info: null })).gaps.some((g) => /holder breakdown/.test(g)));
+});
+
+test('missing holder data is a Caution and the grade is not Healthy', () => {
+  const r = analyze(healthy({ info: null }));
+  const c = r.checks.find((x) => x.id === 'holders');
+  assert.equal(c.level, 'warn');
+  assert.equal(c.title, 'No holder data');
+  assert.match(c.detail, /no holder breakdown/);
+  assert.ok(!r.gaps.some((g) => /holder breakdown/.test(g)), 'missing holders is a Caution, not only a gap');
+  assert.notEqual(r.grade.word, 'Healthy');
+  assert.equal(r.grade.letter, 'B');
+  assert.equal(r.grade.word, 'Mostly healthy');
+});
+
+test('top-10 wallets holding 65% is a Caution and the grade is not Healthy', () => {
+  const r = analyze(healthy({ info: info(65) }));
+  assert.equal(r.checks.find((c) => c.id === 'holders').level, 'warn');
+  assert.notEqual(r.grade.word, 'Healthy');
+  assert.ok(!String(r.grade.word).includes('Healthy') || r.grade.word === 'Mostly healthy');
+  assert.equal(r.grade.letter, 'B');
+  assert.equal(r.grade.word, 'Mostly healthy');
+  assert.match(r.grade.reason, /top 10 wallets hold 65%/);
 });
 
 test('brand-new pools get a caution', () => {

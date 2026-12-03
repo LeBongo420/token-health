@@ -202,7 +202,7 @@ export function analyze(input) {
     else if (top10 > 50) add({ id: 'holders', level: 'warn', title: 'Concentrated ownership', detail: `The top 10 wallets hold ${pct(top10, { sign: false, digits: 0 })} of the supply. If they sell, the price falls.${note}`, phrase: `the top 10 wallets hold ${pct(top10, { sign: false, digits: 0 })}` });
     else if (top10 < 30) add({ id: 'holders', level: 'good', title: 'Widely held', detail: `The top 10 wallets hold just ${pct(top10, { sign: false, digits: 0 })}.`, phrase: 'wide ownership' });
   } else {
-    gaps.push('CoinGecko has no holder breakdown for this token yet.');
+    add({ id: 'holders', level: 'warn', title: 'No holder data', detail: 'CoinGecko has no holder breakdown for this token yet, so we cannot check how concentrated ownership is.', phrase: 'there is no holder breakdown yet' });
   }
 
   if (!ohlcv) {
@@ -217,7 +217,9 @@ export function analyze(input) {
   let score = 100 - 22 * bad.length - 8 * warn.length;
   if (checks.some((c) => c.cap)) score = Math.min(score, 54);
   score = Math.max(0, score);
-  const g = gradeFor(score);
+  let g = gradeFor(score);
+  // Never call a token "Healthy" while a Caution or Warning is on the card.
+  if ((bad.length || warn.length) && g.letter === 'A') g = GRADES.find((x) => x.letter === 'B');
   const issues = [...bad, ...warn].slice(0, 2).map((c) => c.phrase);
   const goods = checks.filter((c) => c.level === 'good').slice(0, 2).map((c) => c.phrase);
   const reason = writeReason(g.letter, issues, goods);

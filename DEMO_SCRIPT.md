@@ -8,7 +8,7 @@ Record the screen at 1280 wide, light mode. Speak slowly. Times are a guide.
 **0:15–0:55 — A healthy token**
 1. Open the page. Point at the single search box.
 2. Click **Jupiter**.
-3. "It gets an A. The reason is written in one sentence: deep liquidity, easy to sell, but the top 10 wallets hold about 65%."
+3. "It gets a B, Mostly healthy. The reason is written in one sentence: deep liquidity, easy to sell, but the top 10 wallets hold about 65%. It is not labelled Healthy, because that Caution is on the card."
 4. Scroll slowly through *What we found*. "Every sign says Warning, Caution or Good sign in words, with its own icon, so it works for colour-blind people too."
 5. Point at *On the Solana blockchain*. "This part is read live from the token's mint account on Solana: no one can print more and no one can freeze wallets."
 

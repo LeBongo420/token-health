@@ -59,7 +59,19 @@ test('survival page: small groups say "too few to say", pending milestones show 
   assert.ok(!/Due later, after the 15 Dec 2026 entry deadline/.test(html.split('After 24 hours')[1].split('After 30 days')[0]), '24h and 7d cards must not use the after-deadline wording');
   assert.match(html, /25% still trading/);
   assert.match(html, /3 hours after launch, 25%/);
+  assert.ok(!/Most never get past their first few buyers/.test(html));
+  assert.ok(!/assume it will probably stop trading soon/.test(html));
+  assert.match(html, /not a 24-hour or 7-day survival reading/);
   assert.ok(!/pilot|23 Oct/.test(html));
+});
+
+test('a real 7-day reading can support a survival conclusion', () => {
+  const pools = Array.from({ length: 20 }, (_, i) => ({ token: `t${i}`, dex: 'pump-fun', dex_name: 'Pump.fun' }));
+  const states = Object.fromEntries(pools.map((p, i) => [p.token, { reserve: 100, volume24h: i < 2 ? 5000 : 0, graduated: false }]));
+  const summary = summarize(pools, states);
+  const cohorts = [{ id: 'old', captured_at: new Date(NOW - 8 * 86400000).toISOString(), pools, checks: { '7d': { age_days: 7, summary } } }];
+  const html = renderSurvival({ cohorts, views: milestoneView(cohorts, { old: summary }, NOW), liveNow: { old: summary }, now: NOW });
+  assert.match(html, /Most never get past their first few buyers/);
 });
 
 test('survival page with no cohorts says how to make one', () => {
