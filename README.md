@@ -50,7 +50,7 @@ Of the newest Solana launches, how many are still trading after **24 hours, 7 da
 | | `GET /networks/solana/pools/{pool}/ohlcv/day` — daily volume for the volume-collapse check | No |
 | | `GET /networks/solana/new_pools?include=dex,base_token` — newest launches for cohorts and "a launch from the last few minutes" | No |
 | | `GET /networks/solana/tokens/multi/{up to 30 mints}` — live re-check of cohorts, incl. launchpad graduation | No |
-| Same endpoints via `api.coingecko.com/api/v3/onchain` | Optional: paste a free CoinGecko **Demo** key in the footer. It is kept only in your browser's local storage and sent as the `x-cg-demo-api-key` header. | Demo key (free) |
+| Same endpoints via `api.coingecko.com/api/v3/onchain` | Optional: paste a free CoinGecko **Demo** key in the About sheet (the **i** button). It is kept only in your browser's local storage and sent as the `x-cg-demo-api-key` header. | Demo key (free) |
 | Solana blockchain | JSON-RPC `getAccountInfo` (jsonParsed) on the mint account, via the free public PublicNode endpoint, falling back to `api.mainnet-beta.solana.com` | No |
 
 Base: `https://api.geckoterminal.com/api/v2`. The Solana Foundation's public RPC refuses requests from web pages (HTTP 403), so the browser uses PublicNode first.
@@ -86,6 +86,6 @@ It is a static site (`index.html`, `styles.css`, `src/`, `cohorts/`), so it can 
 - `test/`: tests, including a safety test that fails on API keys, IP addresses or any signing/wallet code
 
 ## Design
-Light mode first with an automatic dark mode. System font stack (SF Pro / -apple-system / Inter). One search box, big numbers, soft rounded cards. Built to be colour-blind friendly: strong light/dark contrast, and grades and warnings are always spelled out in words with distinct icon shapes.
+Graphite palette (same as Hunch): light grey page, white cards, charcoal type and a warm taupe accent. Automatic dark mode. System font stack (SF Pro / -apple-system). One search box, round pill buttons, big numbers, soft rounded cards. Explainers sit behind an **i** button. Built to be colour-blind friendly: WCAG AA contrast, and grades and warnings are always spelled out in words with distinct icon shapes (not colour alone).
 
 Not financial advice. A good grade does not mean a token will go up.

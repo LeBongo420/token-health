@@ -12,6 +12,16 @@ import { ALIVE, MIN_SAMPLE, share, headline } from './survival.js';
 
 const icon = (level) => `<span class="ico ${level}" aria-hidden="true">${LEVELS[level].icon}</span>`;
 
+function explainer(...paras) {
+  return paras.filter((x) => x != null && x !== '').map((x) => String(x).trim().startsWith('<') ? x : `<p>${x}</p>`).join('');
+}
+function cardHead(title, ...paras) {
+  const body = explainer(...paras);
+  if (!body) return `<h2>${title}</h2>`;
+  return `<details class="disclose"><summary><h2>${title}</h2><span class="icon-btn" aria-hidden="true">i</span></summary><div class="tip-body">${body}</div></details>`;
+}
+
+
 export function renderReport(r, address, now = Date.now()) {
   if (!r.found) {
     return `<div class="notice" role="status"><h2>No trading data found</h2>${r.gaps.map((g) => `<p>${h(g)}</p>`).join('')}
@@ -43,21 +53,17 @@ export function renderReport(r, address, now = Date.now()) {
   </article>
 
   <article class="card wide" aria-label="Signs">
-    <h2>What we found</h2>
-    <p class="sub">Each sign is labelled in words: Warning, Caution, Note or Good sign.</p>
+    ${cardHead('What we found', 'Each sign is labelled in words: Warning, Caution, Note or Good sign.')}
     <ul class="checks">${r.checks.map((c) => `<li>${icon(c.level)}<div><div class="tag">${LEVELS[c.level].word}</div><div class="t">${h(c.title)}</div><div class="d">${h(c.detail)}</div></div></li>`).join('')}</ul>
   </article>
 
   <article class="card" aria-label="Ease of selling">
-    <h2>How easy is it to sell?</h2>
-    <p class="sub">Estimated price drop if you sold this much at once, in its deepest pool.</p>
+    ${cardHead('How easy is it to sell?', 'Estimated price drop if you sold this much at once, in its deepest pool.', 'Rough estimate that treats the pool as a standard 50/50 pool. Under 1% is easy. Over 10% means you would lose a big slice of your money just by selling.')}
     <div class="rows">${[100, 1000, 10000].map((x) => `<div class="row"><span>Sell ${usd(x, { compact: false })}</span><span class="r">${m.impact[x] === null ? '—' : `price falls ~${impactText(m.impact[x])}`}</span></div>`).join('')}</div>
-    <p class="explain">Rough estimate that treats the pool as a standard 50/50 pool. Under 1% is easy. Over 10% means you would lose a big slice of your money just by selling.</p>
   </article>
 
   <article class="card" aria-label="Price swings">
-    <h2>Price swings</h2>
-    <p class="sub">Change in its deepest pool.</p>
+    ${cardHead('Price swings', 'Change in its deepest pool.')}
     <div class="rows">${[['Last hour', m.change.h1], ['Last 6 hours', m.change.h6], ['Last 24 hours', m.change.h24]].map(([k, v]) => `<div class="row"><span>${k}</span><span class="r">${arrow(v)} ${pct(v)}</span></div>`).join('')}
       <div class="row"><span>Trades in 24h</span><span class="r">${m.buys24.toLocaleString('en-US')} buys · ${m.sells24.toLocaleString('en-US')} sells</span></div>
       ${m.trend ? `<div class="row"><span>${m.trend.source === 'daily' ? 'Yesterday vs recent days' : 'Last 6h pace vs 24h'}</span><span class="r">${trendText(m.trend)}</span></div>` : ''}
@@ -65,19 +71,16 @@ export function renderReport(r, address, now = Date.now()) {
   </article>
 
   <article class="card" aria-label="Solana on-chain checks">
-    <h2>On the Solana blockchain</h2>
-    <p class="sub">${m.program ? 'Read live from the token’s mint account.' : 'Solana read unavailable, so these come from CoinGecko.'}</p>
+    ${cardHead('On the Solana blockchain', m.program ? 'Read live from the token’s mint account.' : 'Solana read unavailable, so these come from CoinGecko.', 'If either answer is yes, the creator still has power over your tokens. Safer tokens switch both off.')}
     <div class="rows">
       <div class="row"><span>Token type</span><span class="r">${h(m.program || '—')}</span></div>
       <div class="row"><span>Can anyone print more?</span><span class="r">${yesNo(m.mintAuth, 'Yes — mint authority on', 'No — mint authority off')}</span></div>
       <div class="row"><span>Can anyone freeze wallets?</span><span class="r">${yesNo(m.freezeAuth, 'Yes — freeze authority on', 'No — freeze authority off')}</span></div>
     </div>
-    <p class="explain">If either answer is yes, the creator still has power over your tokens. Safer tokens switch both off.</p>
   </article>
 
   <article class="card" aria-label="Pools">
-    <h2>Where it trades</h2>
-    <p class="sub">Largest pools by liquidity.</p>
+    ${cardHead('Where it trades', 'Largest pools by liquidity.')}
     <div class="rows">${r.pools.slice(0, 5).map((p) => `<div class="row"><span>${h(p.dexName || 'Unknown DEX')} · ${h(p.name)}<br><span class="few">${p.pool_created_at ? `opened ${age(p.pool_created_at, now)} ago` : ''}</span></span><span class="r">${usd(p.reserve_in_usd)}<br><span class="few">${usd(p.volume_usd?.h24)} 24h</span></span></div>`).join('') || '<p>No pools listed.</p>'}</div>
     ${r.pools.length > 5 ? `<p class="explain">And ${r.pools.length - 5} more.</p>` : ''}
   </article>
@@ -124,7 +127,8 @@ export function renderSurvival({ cohorts, views, liveNow, errors = [], now = Dat
     ${meaning(views, nowSummary, age(youngest.captured_at, now))}
   </article>
 
-  <article class="card wide" aria-label="How we measure"><h2>How we measure</h2>
+  <article class="card wide" aria-label="How we measure"><details class="disclose">
+    <summary><h2>How we measure</h2><span class="icon-btn" aria-hidden="true">i</span></summary>
     <div class="rows">
       <div class="row"><span><b>Still trading</b> means at least ${usd(ALIVE.minVolume24h, { compact: false })} traded in the last 24 hours, across all its pools.</span></div>
       <div class="row"><span><b>Real liquidity</b> means at least ${usd(ALIVE.minLiquidity, { compact: false })} sitting in its pools. Abandoned starter curves often still show about $2,000, so we set the bar higher.</span></div>
@@ -132,7 +136,7 @@ export function renderSurvival({ cohorts, views, liveNow, errors = [], now = Dat
       <div class="row"><span>${cohorts.length} saved cohort${cohorts.length === 1 ? '' : 's'}, ${total} launches in total. ${cohorts.map((c) => `${h(c.id)}: ${c.pools.length} launches, saved ${ukDate(Date.parse(c.captured_at))}${c.note ? ` (${h(c.note)})` : ''}`).join(' · ')}</span></div>
       <div class="row"><span>CoinGecko's free API only lists the newest few hundred pools, so a 7- or 30-day reading needs a cohort saved 7 or 30 days earlier. The 24-hour and 7-day readings fill in as the first saved cohort ages. ${deadlineNote(views)}</span></div>
     </div>
-  </article>
+  </details></article>
   ${errors.length ? `<article class="card wide"><h2>What we could not check</h2>${errors.map((e) => `<p>${h(e)}</p>`).join('')}</article>` : ''}
   </div>`;
 }
@@ -154,9 +158,10 @@ function milestoneCard(v) {
     const sub = late
       ? `The first ${readingName(v.label)} reading is due later, after the 15 Dec 2026 entry deadline, so it cannot be shown before then.`
       : (v.nextDue ? 'Not reached yet. The page fills this in when the first saved cohort is old enough.' : '');
-    return `<article class="card third milestone" aria-label="After ${v.label}"><div class="lab">After ${v.label}</div>
-      <div class="pending">${due}</div>
-      <p class="sub">${sub}</p></article>`;
+    return `<article class="card third milestone" aria-label="After ${v.label}"><details class="disclose">
+      <summary><div><div class="lab">After ${v.label}</div><div class="pending">${due}</div></div><span class="icon-btn" aria-hidden="true">i</span></summary>
+      ${sub ? `<div class="tip-body"><p>${sub}</p></div>` : ''}
+    </details></article>`;
   }
   const t = v.summary.total;
   const s = share(t.trading, t.n);

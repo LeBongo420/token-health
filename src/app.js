@@ -111,4 +111,12 @@ $('#keyform').addEventListener('submit', (e) => { e.preventDefault(); const v = 
 $('#keyclear').addEventListener('click', () => { localStorage.removeItem(KEY); keyState(); });
 keyState();
 
+// ---------- About sheet ----------
+function openInfo() { $('#info').hidden = false; $('#info-card').focus(); }
+function closeInfo() { if (!$('#info').hidden) { $('#info').hidden = true; $('#info-open').focus(); } }
+$('#info-open').addEventListener('click', openInfo);
+$('#info-close').addEventListener('click', closeInfo);
+$('#info').addEventListener('click', (e) => { if (e.target.id === 'info') closeInfo(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeInfo(); });
+
 route();
