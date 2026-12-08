@@ -1,0 +1,1313 @@
+{
+ "id": "2026-12-08T0937",
+ "captured_at": "2026-12-08T09:37:27.200Z",
+ "source": "CoinGecko onchain /networks/solana/new_pools, pages 1-10 (newest pools first)",
+ "pools": [
+  {
+   "pool": "2vH3L7BzhxGP3iEQqRDMH2FYkFo7mnNYARiHkFX1hoJ7",
+   "token": "9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump",
+   "symbol": "ASSETS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:53Z",
+   "reserve_usd": 5116.0549
+  },
+  {
+   "pool": "GzjgQTFZDvJzu9uZy1Fjb3EueyRY6jwdmKzyVBUfFjas",
+   "token": "EH94cgrYAsuGjBLMcox7KTf31i4qiV3GSTfC2pivpump",
+   "symbol": "CHIMP",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:53Z",
+   "reserve_usd": 966.2492
+  },
+  {
+   "pool": "CsmjQfTC8gsdgi53qrT1hGCuMHD8Du1AzmQXMKhNiyNA",
+   "token": "28bmQY3gcJwVCL87TykAnSpSaR8xvxXQJL5ENJJppump",
+   "symbol": "xmas",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:50Z",
+   "reserve_usd": 1343.2754
+  },
+  {
+   "pool": "Cj4B122gbumTwFea7SbhkC3wsUW3e2nvBMgzLbfYNi19",
+   "token": "EDbX68iZzD3Qo1CdPCDFiQCrznKHRTuCodms1apUpump",
+   "symbol": "WORTHLESS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:49Z",
+   "reserve_usd": 174.6349
+  },
+  {
+   "pool": "CMbtGYFMA91kVJaj56QER87mYdNRzmYFhvMM8KFvvm3J",
+   "token": "BUNtePCNdeALncBmbMuxp7gWdwnDjgVHUbzy52HSpump",
+   "symbol": "$BWIZ",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:48Z",
+   "reserve_usd": 3392.674
+  },
+  {
+   "pool": "8aBsMjtjP8zgtfj3BXBKBeiUSfdXj2hNUfZPqaxnMJ51",
+   "token": "EApwajGNmAa4KxESwHyKp2fMt5xSGwHcfVsxgPGWE6uV",
+   "symbol": "CAREY",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:47Z",
+   "reserve_usd": 1343.3297
+  },
+  {
+   "pool": "7jzcFMFGNqZGvagxS61A5EBhRum6Yj2eTh6a4kFinHQz",
+   "token": "3XpCaYo2ApDJ6ch1j3AetQG3uFDJJmjwBCjn9Bi7pump",
+   "symbol": "ASSETS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:40Z",
+   "reserve_usd": 2995.5596
+  },
+  {
+   "pool": "9c7y99GraNDwEVVLpWQMLw84yBweAF4ExxUmSde1aV9D",
+   "token": "CYbEewUnSEFRKnLAhE8rNmtpiSQ4WKhA5y6NXdcvpump",
+   "symbol": "sol",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:39Z",
+   "reserve_usd": 914.6491
+  },
+  {
+   "pool": "DvTWXu3TWuECvuBcBWHSLvqC9tgUjhBbdBX7SASqYG9A",
+   "token": "DqbebuRtt5pJ6ZtGXJ1v1hfk9MbLSgpi15BTW52gpump",
+   "symbol": "HOT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:37Z",
+   "reserve_usd": 1821.8836
+  },
+  {
+   "pool": "Fg45jhrLXuKswkTaZjhSa78x92TE3UK4eFwvinLajkQr",
+   "token": "28bmNna6nsm6RqtoHcWUESunncs1LSQYc8xfugdjpump",
+   "symbol": "CRAB",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:37Z",
+   "reserve_usd": 1343.2754
+  },
+  {
+   "pool": "Btw9v4y3dKmcd1UbwwENNTDQ7KvDEzfDWdmMq9rZHvvT",
+   "token": "At9o522w7rcuGR6E9J6HhiVx4XPvRTetd4r3MK6Vpump",
+   "symbol": "uinhim",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:34Z",
+   "reserve_usd": 936.9954
+  },
+  {
+   "pool": "FNYnhT8sraHJF9aRVX4Q1SmXeyGxya4mzYiBeP9ghCw1",
+   "token": "5fZo3zHnzfD7yzXc6E4HQ6UJBUjFEbrKxzNnVerypump",
+   "symbol": "wind",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:28Z",
+   "reserve_usd": 403.7983
+  },
+  {
+   "pool": "BwqY6ioKXCGCGs2mHDamcYvMh2BiCyTrjo8LSBZfeudf",
+   "token": "2FHmdwc5kNBcE4uFpzbxv5egS4muBNyzb4ibQh3Rpump",
+   "symbol": "Fox",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:24Z",
+   "reserve_usd": 534.66
+  },
+  {
+   "pool": "5Luu9SdDNZQSv399tBWC2E6ku7kah1p2Xwn5w6ahis12",
+   "token": "CNTPjc8NWRezD3eeFsRyassLnV4KpYwdMFesd3ALpump",
+   "symbol": "CHAROC",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:20Z",
+   "reserve_usd": 1725.5665
+  },
+  {
+   "pool": "8iTFBWyxk3aCTsky9WLnAqoD8wuMPDqwjAx6pDsMNYgC",
+   "token": "H9Dwa8VkwjhR3wiXvAN94BdokUkrt4eo7Kpag99Apump",
+   "symbol": "DOGUE",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:14Z",
+   "reserve_usd": 2543.5319
+  },
+  {
+   "pool": "8R3pvWN6kFFKYXxyizbzM8h5mZL4ZPeU6A5isoo74KeN",
+   "token": "6BPLwxXPSQmFmL3BQZbYgTZ4Qp3FHaHFRw7WURjCjwBt",
+   "symbol": "PFP",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:34:14Z",
+   "reserve_usd": 24915.4081
+  },
+  {
+   "pool": "6LKsyoCLESBtM9YcJzb4EUT2G7yCSg9LrdYCur8b7FyP",
+   "token": "ChVrTvD1k6NuDPUyhjMozT8Q9CBUYbYceMQJ8iJspump",
+   "symbol": "meow",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:14Z",
+   "reserve_usd": 46.4618
+  },
+  {
+   "pool": "Dovpfbf4cxWFnneTcVucnSVKYQUwXSkVrCBFAbXC1bhf",
+   "token": "5kmcdi5neHrdFRweYuMmdTKXK2fVr7kAW8AsEDofpump",
+   "symbol": "KINDRED",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:12Z",
+   "reserve_usd": 1369.4015
+  },
+  {
+   "pool": "57ugiKGj9dxnRdvbUvXc17C9yrAFuJ1WJTgbChQnRmuU",
+   "token": "4DxJMAxefjDZgTD4kcQAjSQqhmyyjwVSgdXY9DcBpump",
+   "symbol": "DERP",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:12Z",
+   "reserve_usd": 587.5122
+  },
+  {
+   "pool": "BiuWMUUuMFibgopRAqmUMYW3qR2V67RMPnipLHnTuPDR",
+   "token": "wTUmVYUj7uP29CTAdyyKiCyCPC3RfkEpipz7octpump",
+   "symbol": "$EXIT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:08Z",
+   "reserve_usd": 1746.5928
+  },
+  {
+   "pool": "Be2dMpZi38HCVDckoZosYwZ4RhuRsoGbgQrWDh3bSCVC",
+   "token": "GiJssGpaqUT6HpEnXcMdB6LtmKfUNy3EYbdM6hj2pump",
+   "symbol": "speedrun",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:05Z",
+   "reserve_usd": 150.7911
+  },
+  {
+   "pool": "HYLMD9xW9mBsTfjE1F4xLsT8TyKLZcc2oK5Vaog2Wdmw",
+   "token": "6GmVpU7oi7szXPYcL55VBWuxfEGbrvoJ2BBmEKSFpump",
+   "symbol": "Meter",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:03Z",
+   "reserve_usd": 1340.1296
+  },
+  {
+   "pool": "AG4UVAYR1qKtRNLHi5A8hXrjX69piGT46XrXX8xoTRvi",
+   "token": "3FT3TUD285XvEW4xF5qS7ywT8BjvgWjnREs9Ydoapump",
+   "symbol": "FANG",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:01Z",
+   "reserve_usd": 1360.4016
+  },
+  {
+   "pool": "6xDwgJUL9jaaHinnZnAjqiJ8S1gBPGimB4CGGaAoHvs4",
+   "token": "awzR6Du9RCgtQCkCoR7yvoCRtfqxu5SrBtBYJgmpump",
+   "symbol": "SOOTS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:34:00Z",
+   "reserve_usd": 1927.0718
+  },
+  {
+   "pool": "7eSnFHjxVdQpmUdokHqLoeFhWaC9VnDrPXFu1i9EyrV",
+   "token": "CuTb84aavApZ75PWCGpwFQSu5qeyHzZPERfJRmL6pump",
+   "symbol": "PepeNurse",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:59Z",
+   "reserve_usd": 1392.7222
+  },
+  {
+   "pool": "AiwA4hhrKwwGgEsBh6HJGA3YEwxugN1PxubjLDgjQGuR",
+   "token": "By9HoLLvmTzWjrSx6kvD7FNLkS3M7Vq1syYPWhuFpump",
+   "symbol": "Qubitwire",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:57Z",
+   "reserve_usd": 1342.4211
+  },
+  {
+   "pool": "HV8rU2RTZBe6r4mM73mFDZTpHypvnyH3Enzpuo4FaqVZ",
+   "token": "4k7hHyugqa4R2gzHyV9Z6SLM4hySxt4WLQUVFy4Upump",
+   "symbol": "mayhem",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:52Z",
+   "reserve_usd": 3037.3755
+  },
+  {
+   "pool": "2e6b8mFK3SQvqDowqiiKvyukNGZSuBAKSjP5XN9qfhi3",
+   "token": "6aPbDa2ebRtfYUzqPnUgi2fHjpkx4g7CuUg5cr7Spump",
+   "symbol": "TOAD",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:52Z",
+   "reserve_usd": 1807.0885
+  },
+  {
+   "pool": "C8ppYGgn9TxaZQEv73c6FcH7qi6tL5aAgXUBFvNiXUYU",
+   "token": "7MwrcojC7pEBXUr5vQfEbKovq7NWo2oQzTW75k3dpump",
+   "symbol": "CUDDLE",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:51Z",
+   "reserve_usd": 1998.7681
+  },
+  {
+   "pool": "EJhEVhm7sfNEjd2pDY8YuEsrzuwagwfhNoLpLd28C147",
+   "token": "3iumCP2ExAXFYTVb5MDdh37JVaGofarRGLoTDz1Vpump",
+   "symbol": "$EXIT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:48Z",
+   "reserve_usd": 2195.2653
+  },
+  {
+   "pool": "Z5r6tr253UmMT3D2wysfhhC2BLrphjNbyjEBuJwXnLE",
+   "token": "6fRXRZR3fMypzsi7PXB2rLVgvgie59UpGH7QdT3Tpump",
+   "symbol": "WORTHLESS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:45Z",
+   "reserve_usd": 10.0713
+  },
+  {
+   "pool": "2JrrAC4g4ycSp6v2yPug6J1hyJRCeh92aGndcLe3amrp",
+   "token": "Bs44ZTdsG7EKWKFGMWwcQPEdj4Y5ueQcYc6XXSphpump",
+   "symbol": "$EXIT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:30Z",
+   "reserve_usd": 1435.803
+  },
+  {
+   "pool": "7FeA5MBx33tY5y5XbSp7hEZnR6mSfjxe5nbtqoYz1GFm",
+   "token": "7ettcdiRhfLBiDsFcZ1xA1dbMbd5rFdyrqVoAYmDpump",
+   "symbol": "Fox",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:28Z",
+   "reserve_usd": 168.429
+  },
+  {
+   "pool": "8yAWMSVB1xUBnahi1xtoJqyWpCRogRzz616Cdpng3HED",
+   "token": "6Dou8mFXcafmz9eL4WtJsqnpZFYVnuwHnvy6ebF4pump",
+   "symbol": "DOGE PAID",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:27Z",
+   "reserve_usd": 1775.6128
+  },
+  {
+   "pool": "9VeJGoExqwhegNDSBZRxsJgUtEz3VCEhJDwN6H4HwH33",
+   "token": "GhgzSqJ4JQf8T2goAa61ShwkPbbADrtwkQr535rjpump",
+   "symbol": "SOLANTA",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:26Z",
+   "reserve_usd": 1000.2065
+  },
+  {
+   "pool": "9U5Fb44MX4iiEsp4mU2uxb9bQk34jcmw1aTC6RtaREpC",
+   "token": "4uaJaXDxNKMANPu1hrpWqSX8EmbXMwqAChVTKZj2pump",
+   "symbol": "meow",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:24Z",
+   "reserve_usd": 127.7055
+  },
+  {
+   "pool": "G4nBwEaGVLDZCWuuvmsNEAaeMo5jkvXhH22CwZ24TGP4",
+   "token": "9knWKethkGEQscwTN3awPFcWyjA7SPJi19qkHxCRpump",
+   "symbol": "DOOB",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:23Z",
+   "reserve_usd": 30.3104
+  },
+  {
+   "pool": "45Yb1rZU9DNmdMDGoKfvad44iHFssajvc2LY1geWLL3a",
+   "token": "AxF9poypjWLV1Dk7xPjgPX3ePgrmzsK98JuJGtA9pump",
+   "symbol": "calldog",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:22Z",
+   "reserve_usd": 3013.2327
+  },
+  {
+   "pool": "4vyU11tKMN7ykbdXMKf99cpFVDnGFDtUCFUBw5HNrDnw",
+   "token": "N7rn66gXKgnrYknAhFSnhokEVe5nVQqy3SAha82fekj",
+   "symbol": "PFP",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:33:22Z",
+   "reserve_usd": 81205.2407
+  },
+  {
+   "pool": "2YDuUzAkdhPVdcPurpfU66ZNVXme5qv2c6ZTS3kTs6Mw",
+   "token": "9ePGpnGGbTpxwb4YysNv6syEhhKAJpSjBWXwmXdgPnau",
+   "symbol": "UBF",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:33:17Z",
+   "reserve_usd": 99824.6445
+  },
+  {
+   "pool": "4okfajt4Pwv95TdWvcazCpYNq142vj9AHqycTEG1Vqcu",
+   "token": "Bfs59BZ4HstD5z9gtDYGTcHNVA8JnT51wxUdctxypump",
+   "symbol": "ULTRA",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:17Z",
+   "reserve_usd": 136.1009
+  },
+  {
+   "pool": "DxENSZ65gUD3M5d8VQG2GhtntynbAjX7yx5bGWuWgkPV",
+   "token": "2VVRbjh3fend5PqCbZz55srqo1R3SZXweewaJdGwpump",
+   "symbol": "IM",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:12Z",
+   "reserve_usd": 17.9223
+  },
+  {
+   "pool": "G2hVt8xP4AnMyq8zkJjiCzXQ8vzQKUu7Ti3tdk1iBCqf",
+   "token": "Ahpk1HZv8csGDDjgFzLMbgAXgrCNjWv39wmWbm6epump",
+   "symbol": "STRN",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:10Z",
+   "reserve_usd": 1352.0545
+  },
+  {
+   "pool": "CYTs1644pXMdSg6umCSr5Jjsr6wSPrD2nEMuCwGq3KUi",
+   "token": "HNHj45fXVZv8GTzeiiHCEcLoM6hRZkBheJrKx1XNpump",
+   "symbol": "Pumpmas",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:10Z",
+   "reserve_usd": 1345.9924
+  },
+  {
+   "pool": "FoNfUFBXiq3fLb6VhSQErYD73KbZUNMfaQCRn9wyLWMg",
+   "token": "9WaCLCYX1Y1WZtsRxRvHb7YQXw6m53vGXGzeszscpump",
+   "symbol": "MCH",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:08Z",
+   "reserve_usd": 1394.0543
+  },
+  {
+   "pool": "GGxGTnqyQ8bf6HHTodAqQXPHgoUGSHvYmQpuixxyTFG9",
+   "token": "2A5N3TAhGtz7pDLmTL1fWYBpZnSVutLmJv8GDSkLpump",
+   "symbol": "NMC",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:07Z",
+   "reserve_usd": 2448.3768
+  },
+  {
+   "pool": "G1ikCbp5mzhUYAbmMWrkjStwLZbWCUW27NEwz2jfbeyb",
+   "token": "6F7qn7bULaiFGzvZxWdN9ZKup57g1UPD47yvTbCVgF73",
+   "symbol": "ASSETS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:33:01Z",
+   "reserve_usd": 3436.8595
+  },
+  {
+   "pool": "2DmQ8mwhhQqWPTEWzCPY7ZFMHMEnFBvL9un6fTRdAKKP",
+   "token": "2QAGoVDz4wVeGTYzgn9jGsTUMeDbn7HZMa7WkGWEpump",
+   "symbol": "ABTC",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:33:00Z",
+   "reserve_usd": 4.2761
+  },
+  {
+   "pool": "13zExDymziSd1yVkT5xf6o1DbGa2NvoQxKJf4oM6q7i5",
+   "token": "CF3Sk9Gbs3awZbkic76gMkgw6qK84r4T1z1DKqtrpump",
+   "symbol": "BRAINROT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:56Z",
+   "reserve_usd": 1112.4766
+  },
+  {
+   "pool": "EHLcuXNua3Zw1YjrNJ4tvJE4vJ8yRVeZ8wxKKuZoZimP",
+   "token": "6i23jiFVC8n4yttT5P9Cgh1s6mDttpqxKMRgJaYyUMCR",
+   "symbol": "PAWSTRUT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:54Z",
+   "reserve_usd": 1341.1405
+  },
+  {
+   "pool": "6TinvrSPPVwVsgr9xUjQzx8xPcUgmEtnFx5ifxgFU8LJ",
+   "token": "Geu17NeF6fi1guoENtH9MU7CfyE8npTEFu3MqQdWpump",
+   "symbol": "kfc",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:50Z",
+   "reserve_usd": 381.4942
+  },
+  {
+   "pool": "9U7QF3bgRgXikmaeu98rLFv5cghfRpQ4PJQubnPyaWJw",
+   "token": "CY24Pzh5SaHXvDUjxrBvomg3mNhxnVEgReSQofeeGJHw",
+   "symbol": "PAID",
+   "dex": "meteora-damm-v2",
+   "dex_name": "Meteora DAMM V2",
+   "created_at": "2026-12-08T09:32:48Z",
+   "reserve_usd": 19158.657
+  },
+  {
+   "pool": "GbGXUK6WGdFGu8YsHpTgoP1RDkD5HX9QAMCmFaayanpk",
+   "token": "AWQtoacd74kWHUdwQ2pxoFrieigGW25LquGdpHnPom8c",
+   "symbol": "QRL",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:32:43Z",
+   "reserve_usd": 25992.3566
+  },
+  {
+   "pool": "7ZvXVRHcKBcPfmV3xRXW4956ZZSg4ihyANfe2bJn3cN6",
+   "token": "2Sq4HfCqHjwQ9v7xrnNvFWBMmz7mWSYBHV8MjHdSpump",
+   "symbol": "WORTHLESS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:43Z",
+   "reserve_usd": 94.4133
+  },
+  {
+   "pool": "FJVLpLVoRBzYRMnFCwzmfvY7vnD6kMSmeMJBnGCwMNQe",
+   "token": "FdszXpSYZm9H2uM9S3p1J2oX7m5pC1opGZuGJD1Fpump",
+   "symbol": "mayhem",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:42Z",
+   "reserve_usd": 6.0923
+  },
+  {
+   "pool": "6bfSnMtRrKJoKwmKt9sHgzg5d63ER6Tt3KTGjcPirhnG",
+   "token": "59ccgMqDQBpGwk8HqiZgrprqVoitcrQau5RgwAZwpump",
+   "symbol": "ch",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:41Z",
+   "reserve_usd": 2085.4594
+  },
+  {
+   "pool": "4Pk1yr8YKDCjXdLgrnFggWsTxBVWp3xXtH3KvgvYnE1U",
+   "token": "GraoxExRveg5o9SGq9dSpafnFzk1QBDWqsyBSafBpump",
+   "symbol": "DOGUE",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:37Z",
+   "reserve_usd": 1383.3044
+  },
+  {
+   "pool": "H7sMAkmkcikpucPHo58e2zA8oP6YQC4guhCKLx4ebbA9",
+   "token": "G1coywTTKF7nqw6raSqzh2oKciGsL2o5Tr3hbNUApump",
+   "symbol": "mayhem",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:28Z",
+   "reserve_usd": 1916.1497
+  },
+  {
+   "pool": "2RjCGE5qg7iRGmYdyx83Wvf4rQ8Ak4aFv3pF3VrFAT4a",
+   "token": "38tLXaGdctM2YcAL4uj1g4YQ5zrMTunhcUjp1LyApump",
+   "symbol": "GetRich",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:23Z",
+   "reserve_usd": 1638.7412
+  },
+  {
+   "pool": "J6ZdnmkeJskAbP1Cv2ekTRKm4BsZcs1oqH2sVT6znqRF",
+   "token": "7iL8XXV5paHKS45S91XZD74BgTwLQ61z46KdQZUvpump",
+   "symbol": "CD",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:23Z",
+   "reserve_usd": 74.5763
+  },
+  {
+   "pool": "Acf69J54RK2YyHasYRsdJrrPnW9W3NmuPQkwcHicMfQM",
+   "token": "GaHpnbtkmCS8fZ6SPzkBANiZPCMvkPbRW4BTaV79pump",
+   "symbol": "MCH",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:23Z",
+   "reserve_usd": 1195.3001
+  },
+  {
+   "pool": "9drFyqX8C8AEVthdqsarfENMraEXv9tgYCgwdfTXsGiq",
+   "token": "AqfGEFuDfnX4DCfnkroE1gwJgEq6NfT8J9pPjA4Gpump",
+   "symbol": "JTTW",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:19Z",
+   "reserve_usd": 706.0871
+  },
+  {
+   "pool": "2hDnPZVwyP3Cv66i1zRkQrMEH3kqVfKf66emo65ZBcXv",
+   "token": "7jH5DZBGcqaT4fHLHgZakSobbhkcLw8zVveLyQTEPfFt",
+   "symbol": "SolAURA",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:19Z",
+   "reserve_usd": 1340.6299
+  },
+  {
+   "pool": "263E19W8f772n8hHEs8o1kfniVZoF3Z79sZUbAy4mNc3",
+   "token": "FY2xJoE1oGgzv8oL3KqpNc8RRfs84aE64ASZzUB7pump",
+   "symbol": "CHAROC",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:18Z",
+   "reserve_usd": 122.5893
+  },
+  {
+   "pool": "AFQduAy18pAzuw4T4bmfxqJgQfChQrvJYo1W1q8zGvtB",
+   "token": "7HFmkSBR5WpsgNAp1C3XKtHNRwWajLfP5PWsu4vo364v",
+   "symbol": "ELF",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:14Z",
+   "reserve_usd": 2160.9916
+  },
+  {
+   "pool": "D5kX7AZpjJrGy5eLiH34x6FcnRk3wqBtxAT9Hxepumuv",
+   "token": "xM6UR64fZD9fggCE7oANVBtVpX5iAMRMgbbqG2xgDyE",
+   "symbol": "2027",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:32:10Z",
+   "reserve_usd": 27939.3279
+  },
+  {
+   "pool": "2cWDSnty9n6LueS3otz5HAH1mL6buLy6K6XWmRg7bMeV",
+   "token": "RESfPQUSfd6KJ4v8zNJVfaDprwBfK6kr432vxiFMfA8",
+   "symbol": "PIKKU",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:32:08Z",
+   "reserve_usd": 0.00004483665744
+  },
+  {
+   "pool": "8TWXBWCUMgQAJKZHJP36kMri1scADN88zsNHVpLgxQBy",
+   "token": "FYe6BtCu4ZE8pd1zEkEBWT1y7PNu5hNnqXh9eWKUpump",
+   "symbol": "mathem",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:06Z",
+   "reserve_usd": 1181.5747
+  },
+  {
+   "pool": "EYtFJDVsfoNMVRA4TiU2FTTMysYcB77HYTshkMDvLvXS",
+   "token": "FxUfSJqkZTPSwu392Uh9K4WN3caVtoBmECcEytaQwLdC",
+   "symbol": "INU",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:06Z",
+   "reserve_usd": 1340.9163
+  },
+  {
+   "pool": "26NY7mk8szvuVW2rypXy18eGqttwaxrywYKwSj5YacCt",
+   "token": "FPF76MUeRZWainxYE91Yur4UebA8sHgXBegNESvopump",
+   "symbol": "$EXIT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:05Z",
+   "reserve_usd": 305.753
+  },
+  {
+   "pool": "4dZGXGeSrUPFubAaSha7M2KACWeWgJK9xZqdvRUbxCf8",
+   "token": "9NJYswZJSetRSEFDfHwV1h3tZvCSjdevXMvK5j9Epump",
+   "symbol": "rekt",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:04Z",
+   "reserve_usd": 1451.4797
+  },
+  {
+   "pool": "G6GK3EwAz2PbZf9a3vPyBbMuhu6dRc3y1jdXeJX8jYLx",
+   "token": "9A9wXL5jvP26cfbsYgkavjcFtmLZp9KRyjrVMiKApump",
+   "symbol": "trench",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:02Z",
+   "reserve_usd": 508.4469
+  },
+  {
+   "pool": "5XSDetGCC3JLpcjzNYvGG1BMbcjddqThR3SeKN5n6qDR",
+   "token": "894U3t7JPLskkBGqQMPzWNiY19eDnqeqENYhUqckpump",
+   "symbol": "JUMP",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:32:01Z",
+   "reserve_usd": 2870.007
+  },
+  {
+   "pool": "CP96xqdPk3CEFffkYSEu1mwaP5QnsM82nuMGSNHUGH2N",
+   "token": "8Rs3tTyYxM7B9Nmk86gDp7NF9RJ9UydcyxcMDB5qpump",
+   "symbol": "$AGECHECK",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:59Z",
+   "reserve_usd": 1340.7575
+  },
+  {
+   "pool": "4RF76FVePNLh3qA31VPrMfEetWriUTadEEmUy7pQg2Dg",
+   "token": "2TKTPLb63tSrP5yJwTTMLZL6rVCc2JBrC7Yaqq7Lpump",
+   "symbol": "SHITPSI",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:57Z",
+   "reserve_usd": 4.3835
+  },
+  {
+   "pool": "BDk1MxvHQfQoThV6wUdDbmtwC6Powc8oBqGSvNd7gZ9C",
+   "token": "F1t8eGnDjKcSaxNg1uKZxkv87DquL2n5JiE6NB9gpump",
+   "symbol": "lptp",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:51Z",
+   "reserve_usd": 1250.8082
+  },
+  {
+   "pool": "BG8BSohTuvPGACjzzFD1yc7UR5ZrnYVdcLw3ZyWvtThb",
+   "token": "9PRA1c4zhrGJNHH36r7ap3VzjmfpebjEjx1MRo42YWnB",
+   "symbol": "‮TACPOP",
+   "dex": "bags-fm",
+   "dex_name": "Bags.fm",
+   "created_at": "2026-12-08T09:31:49Z",
+   "reserve_usd": 592423.9368
+  },
+  {
+   "pool": "FcJZsFa5uUhyy81FXoFVGMgA8VXQ7CwJLc4GgspE4FwT",
+   "token": "8uRr16VLKXpArmxgS96CBpxi8fCXGZSLAAWvfMFDpump",
+   "symbol": "JUMP",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:47Z",
+   "reserve_usd": 718.8693
+  },
+  {
+   "pool": "2TDUmohPFiuNjrXYZYP4mNahgJgp6jJvRkB5EY2V3Eap",
+   "token": "Hrkgu6FETfMNZuEgspTvH6a8MoWpJLSRzJ99ZSWepump",
+   "symbol": "EVIL",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:46Z",
+   "reserve_usd": 1860.434
+  },
+  {
+   "pool": "56QWcngzkcrThtfhUBeUxht5nxHUREPFDRECjT4BDrbb",
+   "token": "ECKfFuHZw5yQZLMRJfjwGcEKkKVDYYuRLFsFJgY3JbU9",
+   "symbol": "jellyjelly",
+   "dex": "raydium",
+   "dex_name": "Raydium",
+   "created_at": "2026-12-08T09:31:43Z",
+   "reserve_usd": 301.4764
+  },
+  {
+   "pool": "2aDaRF7cgm1euXPujEDWfdHTr6M6LXzVtrEung5MTCJ8",
+   "token": "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS",
+   "symbol": "POPCAT",
+   "dex": "meteora-damm-v2",
+   "dex_name": "Meteora DAMM V2",
+   "created_at": "2026-12-08T09:31:42Z",
+   "reserve_usd": 1.0023
+  },
+  {
+   "pool": "8CxPYt4w1rNaRNcJY3fooec6GaLws8p6RjmhUERUrtHP",
+   "token": "CX5CPLAH5MFeiw9XvpaCLbrFcthpP8paJ4q2Kd2opump",
+   "symbol": "pikasj",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:36Z",
+   "reserve_usd": 384.0402
+  },
+  {
+   "pool": "2Gn1mUz7eZNH638qTjX9c2CHotdow2d4UkHrDt2yB1N3",
+   "token": "AHLgMXxCMjgVrn6mSw1ouhh4enW3AU7davWuuWygpump",
+   "symbol": "wind",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:34Z",
+   "reserve_usd": 7.3482
+  },
+  {
+   "pool": "CTPRfas3FB9t6WGcei3ixpr9XGvmAj3DXUhSsBaMBHdm",
+   "token": "CQYs1cKV8hNCHc6Fi58pn8sKH1q4ruJo9us8iryCBAQL",
+   "symbol": "ME(ME)",
+   "dex": "meteora-damm-v2",
+   "dex_name": "Meteora DAMM V2",
+   "created_at": "2026-12-08T09:31:32Z",
+   "reserve_usd": 0.2957
+  },
+  {
+   "pool": "H1aULQ3jnocQ4CC9v6zhpf8qLNnCqABhCtSh9gkJWRNu",
+   "token": "FjQadehWyCVZpK23ewfaea6VXyZza7WRok1bNqPypNT4",
+   "symbol": "T4",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:29Z",
+   "reserve_usd": 1346.1229
+  },
+  {
+   "pool": "8yxXJUw4BPuWWR2gUAoqVgoRBbS9XpiMfu9Ve4vNxtYX",
+   "token": "6GoU3APm5xAcFoz6pF9DSvRMQRJ1u5HQ6Kj9PhoCC8wS",
+   "symbol": "FMUSK",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:31:26Z",
+   "reserve_usd": 21791.1684
+  },
+  {
+   "pool": "AEkJV3UrFYcUY7sV7QjtUhLNGRXyaMFyt3KdUeFwsw4i",
+   "token": "3JCpuXdod9gW9js18tZfGViP7kko1nortkeXwPEYpump",
+   "symbol": "$MFRG",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:25Z",
+   "reserve_usd": 220.5264
+  },
+  {
+   "pool": "BFus1QH3Nm1WmtfYAPY5aWJzBJ9ckCHr3LYUHc3qjdqE",
+   "token": "5rkPppQc5eLeCXpwnjUvLqpbm1TN3qRqM1jG8abvpump",
+   "symbol": "lptp",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:24Z",
+   "reserve_usd": 48.1502
+  },
+  {
+   "pool": "7iAU6gyRDVJKNRBS8GXKbjEzKtodE2hCN4ajrY6QGLxt",
+   "token": "79CehBQASy8E45bwsyDQgRDKqtwpVzj9rP7qCVXepump",
+   "symbol": "Pikku",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:22Z",
+   "reserve_usd": 1342.2881
+  },
+  {
+   "pool": "7QCqnRY4gAXmjWGt68K2Kx8bKRJBCjJWBBxx4mkRb4km",
+   "token": "6DMf6L3CNR8yVvQGdQW5asR3J1wq9KWgpxxPrYuppump",
+   "symbol": "meow",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:17Z",
+   "reserve_usd": 5.7245
+  },
+  {
+   "pool": "HRozVfsKc9D7AaHkoNKQ3uDfHEp8PCDwaQ9BpHFsdAmj",
+   "token": "B3e2tgqkjEmBCwvTgxvtJ5axX6wpcu25G9zbodsypump",
+   "symbol": "CUDDLE",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:14Z",
+   "reserve_usd": 424.3723
+  },
+  {
+   "pool": "5gLK77rCMpwQZaicKmb8JdyeHpuvByZWPUMVLynCY8i9",
+   "token": "FZ9cS8mzkCYBZJaBPHJZV5FCxYnNZUJsyA7aGt95pump",
+   "symbol": "MGOAT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:14Z",
+   "reserve_usd": 859.1135
+  },
+  {
+   "pool": "8kHzW9zqVLjKwCDoNRsnvRKpKYDHkWaBsmLyokizvARV",
+   "token": "Hh8934kRsUBWYzZtdum5amasEkZaQt3NJJ9jLEA3pump",
+   "symbol": "$EXIT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:09Z",
+   "reserve_usd": 483.454
+  },
+  {
+   "pool": "L32rZ1tkR3ahZ6Uun9e387BHsV3ZSrRmaEmMgTBjj9w",
+   "token": "CUCmD5A3BzyZ3rq3qmsFjr4dhLPQMUANTfVUsAmApump",
+   "symbol": "GIGF",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:08Z",
+   "reserve_usd": 1362.9675
+  },
+  {
+   "pool": "8cgGatuDFm9YJLqPghKbHFZQ47d1odvqDpshGr2fFgxL",
+   "token": "EyerMF28BW25KefqcwW8r2DjCN1bRoCnKW1aTTcqpump",
+   "symbol": "STRN",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:08Z",
+   "reserve_usd": 1360.1821
+  },
+  {
+   "pool": "8CCypZmQG2RdEDVC1nfjs7CUxUMz8griCSbyRiiKUVSZ",
+   "token": "Avh1b4vkAGqxqKBWJADwLapDY8sifADU5sRnXJ1Rpump",
+   "symbol": "MCH",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:03Z",
+   "reserve_usd": 984.3388
+  },
+  {
+   "pool": "3LSzxVNVXfqsMqpAcHx8wydEjGdsiPN2TiKriPpGTzVj",
+   "token": "9sieLHfPvwnUPKoHK7GYygF4j4geEkPE38odah89pump",
+   "symbol": "meow",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:02Z",
+   "reserve_usd": 265.5816
+  },
+  {
+   "pool": "9AB5B45MzBdHqXWXZmN85ek9kCrh8kqw8KPrrfgAHBrt",
+   "token": "Ew3XWVvs9kZryUSvwsTZfAZCQpSffHxjHBKsAVsEpump",
+   "symbol": "SAVPIR",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:02Z",
+   "reserve_usd": 1464.1365
+  },
+  {
+   "pool": "GdCkhELHXqz1PTDjfpZ7e5UTiNccFb5DNV31BWuzWVLG",
+   "token": "5EtzCBT5epriqqg673CKYTJaMeQ7nrhfWev1n3Atpump",
+   "symbol": "speedrun",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:01Z",
+   "reserve_usd": 218.7876
+  },
+  {
+   "pool": "Ftjs8RThMEAZ7kvZccA9Qs1TGHdXufteJ1JbahwM6pFg",
+   "token": "8vRpxFic2kL1yb896sgyNc7ECj3hCAU3Sqq3dPnHpump",
+   "symbol": "SANTAHAT",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:31:00Z",
+   "reserve_usd": 584.3749
+  },
+  {
+   "pool": "34cTeySTBTuhbZXkh64mb1QNkzfBQwuzE4gCFKoAtfWj",
+   "token": "2s83jAYkdXqCnWVwP9FD4yMdeU38AYi9eRemkjnwpump",
+   "symbol": "SCRVAN",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:56Z",
+   "reserve_usd": 2941.6204
+  },
+  {
+   "pool": "4KhbWujXcvHRJEhFZw2qeKQKDfpeAxh1s6bPbtuoJ85K",
+   "token": "AMHmX1tEVFi7z2jkUrqLv9kpuoNnymcbVnZfzTCYvu6y",
+   "symbol": "SolAURA",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:55Z",
+   "reserve_usd": 1342.3666
+  },
+  {
+   "pool": "5FfctGpZPnMccELCwLW68pvPuy99KjPSUtHWYF1oZdhT",
+   "token": "CYeYMWLXAHsx8jm3t5fFtazWByF1bL9L39Q4jFkbpump",
+   "symbol": "$SAD",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:30:55Z",
+   "reserve_usd": 1.7027
+  },
+  {
+   "pool": "BEYTQhy9jbxbGtR3DnzRdPxZf8wUiR8xcjm22U3ScoDG",
+   "token": "2izuGTFuxwmCLxgtERnyw8MaSv2xS423LDqMipP7pump",
+   "symbol": "DI",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:51Z",
+   "reserve_usd": 1339.7409
+  },
+  {
+   "pool": "69BdRsmw6um5nvD7nFXn9SvTT7Ztg2QkirQwwnTyZf9w",
+   "token": "9EKtHzgPeTEzt5xFdXrXDGUEcPA1XhEjyf6h7SNxpump",
+   "symbol": "IM",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:49Z",
+   "reserve_usd": 186.6599
+  },
+  {
+   "pool": "3jiaJFm5wszH58UeCzDpTLhW9w1zQfsfYKEhKqftgrWa",
+   "token": "A8xMu7HbQdKyTS3qaN3hu3pX75Kqq4FeThEgiwsPpump",
+   "symbol": "beer",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:43Z",
+   "reserve_usd": 338.7415
+  },
+  {
+   "pool": "4kn1bjbxMPQAucgq3oRQqxDJefgRQfn5En8PSkxHjqXq",
+   "token": "APNYuFYGt6KYfyVXVpBrMUUiedy9nPFxALs9jmqXpump",
+   "symbol": "CHAROC",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:41Z",
+   "reserve_usd": 1048.778
+  },
+  {
+   "pool": "DGNbLrdaGUJ44N5CzwTX2ev84teQELEt9vZESxBvmtg9",
+   "token": "dH6woAvK6oHbKrzZkTsWXDhczUTsFaGyZHbFHh6pump",
+   "symbol": "DOGE",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:39Z",
+   "reserve_usd": 373.0634
+  },
+  {
+   "pool": "2KdzSx5wXEr5SJ6MWb28fqfgvEfpLLWuWbCoMA6Bi75o",
+   "token": "64cVjPEn5ws98J1MfhNHnj8AFEZyqAr7UR97mN29pump",
+   "symbol": "Snibbu",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:28Z",
+   "reserve_usd": 1591.8674
+  },
+  {
+   "pool": "9M57FBUJiG9tKMv1u19rHK8Y1WtrbKKLcVDQyMzjuJHq",
+   "token": "97FZbxPPdinN9iwy4fhYnzqNeGNntXiXoSw5umPsbonk",
+   "symbol": "PNKDISCO",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:30:27Z",
+   "reserve_usd": 0.0906
+  },
+  {
+   "pool": "6cTp129YAHF4w4pg4QLN5zBdRP2Spka8XbcH4az2VnhY",
+   "token": "CDMwKzQ1RDcPA9rfGwnaLNhKs9j4tiszBmMcqPz7pump",
+   "symbol": "LMAO",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:26Z",
+   "reserve_usd": 1267.7431
+  },
+  {
+   "pool": "9PptDt8jgXk4dHWotG4pKWKVpcpFfgcLg3VKVt83VfXs",
+   "token": "7xR9zRn7cdRDiurNTW6YPPJLCmj7Uit9XaxHjf3Fpump",
+   "symbol": "STRN",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:25Z",
+   "reserve_usd": 1343.1735
+  },
+  {
+   "pool": "E8CQfaqXravEZgTEzyiyNihXvhJ6Xmsyqoihf4V99c42",
+   "token": "GjhHY6G4QKPPggYgNpsrx7N2myymZYP6BQQg1Uktpump",
+   "symbol": "DCTY",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:23Z",
+   "reserve_usd": 1352.9456
+  },
+  {
+   "pool": "51gxC28j2mBVfrgncSCi6UR6796yTbL3uAgKaxS1YGfJ",
+   "token": "4qbmbFbejTrhycoXnGCxzkc566LXka5HZygrCvD2pump",
+   "symbol": "uinhim",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:23Z",
+   "reserve_usd": 1011.2764
+  },
+  {
+   "pool": "9YGurnbkKeBwqLy4YBHzcvG14vfVskgzj8Nix4Pwi19P",
+   "token": "FwkBYMnX31A9UhbCTvDEKcJ7CcYRzFsEnEv2vsFoL2ro",
+   "symbol": "CRAB",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:30:21Z",
+   "reserve_usd": 14942.1818
+  },
+  {
+   "pool": "2MnkE1FSfb15pJkKjJawo5UwPtEqH3rBc4NkxEB66gtc",
+   "token": "85rtEVkfWYE6LdyA9P4gjbvNLCKa8WQCdVcFXNAApump",
+   "symbol": "kfc",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:18Z",
+   "reserve_usd": 5.2213
+  },
+  {
+   "pool": "9tEJm6VzUGJtYEpfiFWAHCV2Q8iCF3ksh451iMhgGCD4",
+   "token": "DkqLX9E2RwZ6NmSKqWp4kaZY9bTLasxjxZ98FYpUpump",
+   "symbol": "Possum",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:17Z",
+   "reserve_usd": 1383.0513
+  },
+  {
+   "pool": "4R7vcrLzKRFeH63E3fmUa9xHbBVvujJe7pw31rJyPYdr",
+   "token": "4g8JZyvc9vZZch65QT2vBCve57xmofKQ1sjD47iBpump",
+   "symbol": "me(me)",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:07Z",
+   "reserve_usd": 2238.0014
+  },
+  {
+   "pool": "5aDK8rwNEycWwvVE6AWbXMcXSn4sXFGXLk17CwJ6JpM1",
+   "token": "EWbRLcHd883jNUcooJXgCWRtCT9YnfSA7UQUxPhu8W3L",
+   "symbol": "Smug",
+   "dex": "meteora-damm-v2",
+   "dex_name": "Meteora DAMM V2",
+   "created_at": "2026-12-08T09:30:04Z",
+   "reserve_usd": 1854.0677
+  },
+  {
+   "pool": "5n3zwCSmNk91rxaY6yBevrFAeBKtYer3nUSE9yAUsCko",
+   "token": "DkwA67FGNdb4nFN4Vqg3wv5RodDtM8p5CxuKV2txpump",
+   "symbol": "meow",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:02Z",
+   "reserve_usd": 8.2969
+  },
+  {
+   "pool": "DZTyDwU5RKhXJZUf4ELVBR9XLLnDbTC31RMuT7tNbrBr",
+   "token": "7PT3vq5CyPvqGBgxqVRDWB8qyw3gV3vxJfegoJDcFtPF",
+   "symbol": "D",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:01Z",
+   "reserve_usd": 1339.3205
+  },
+  {
+   "pool": "DgD6LV8RuDDpWLQBGonRGZQs6zzT4e6iqmnnWepG9atj",
+   "token": "DXqLBn2sH3oTbVGxPySaqPNEWLPdC6YktzVmopsXpump",
+   "symbol": "DOOYET",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:00Z",
+   "reserve_usd": 1.6967
+  },
+  {
+   "pool": "47fiuQpCYcDuLTa1p9uPfTqBkBZp4gGh3Vq7acN7GDYw",
+   "token": "28vukqNQkSNSubT9of8JL2stxsLLqmqELkUnoGV5pump",
+   "symbol": "FERSPE",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:30:00Z",
+   "reserve_usd": 1345.2241
+  },
+  {
+   "pool": "3VCtY67KDbDk8reoskfHd2aUSpkuS9XWuLkKqd4pECvJ",
+   "token": "6RymnehvLrgjVhsfgujP7jgxx6aZUz1vRf9DPe7Dpump",
+   "symbol": "STENKS",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:58Z",
+   "reserve_usd": 157.7911
+  },
+  {
+   "pool": "CwK34TntcyaiA656DX5xycJGDtSWRXrsKmUakHkfonXr",
+   "token": "3eQNkRR2Y6t58Ee62PFLfq79xPKB2JH3Pr4d6vYYpump",
+   "symbol": "SCRVAN",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:57Z",
+   "reserve_usd": 86.0008
+  },
+  {
+   "pool": "EHQBNnLtQwM58zP3wHY8kH6ZjiXkhkYQmh3pABzKEQGK",
+   "token": "9LiiTKj1KmroLKf1xgsSF1Q8643VGfYHXUgdwGULpump",
+   "symbol": "sol",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:53Z",
+   "reserve_usd": 1.8597
+  },
+  {
+   "pool": "3d7MnPhf9oCoHVtoYRZ3VEjFGLvkgwttr8Bb6MK6KbnA",
+   "token": "3K5sfVF7TogV36ZZjiVKjTLqvnksHZD3K96cyvHmpump",
+   "symbol": "GMinu",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:53Z",
+   "reserve_usd": 1378.2456
+  },
+  {
+   "pool": "4f6GYPTikX5qTjrWzFJH9E1zsEuhNT3UoDSft5cysrf6",
+   "token": "8vZZAS9v332TLEHpNjCwRdNjEq44eELwfWwfjvXy21YT",
+   "symbol": "ACR",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:29:49Z",
+   "reserve_usd": 0.0544
+  },
+  {
+   "pool": "4miFMFPHZyTTrYAEM3g6ojLBxhePNvmJ2Z1t1p4i64ZN",
+   "token": "5eCMYtMaUmDSTrLYQEK3rnKdwmnmjy21PrZKqr3NqQo8",
+   "symbol": "币安群岛",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:29:43Z",
+   "reserve_usd": 19573.3877
+  },
+  {
+   "pool": "14fR7Q49CuSjC7rUCR39Hd1Eu2dRsmxcaiusbNCDpsGm",
+   "token": "8SZqh1rprfuvY2X1Jgtom4DR2kvU7ynDnuLFbdicpump",
+   "symbol": "BY",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:40Z",
+   "reserve_usd": 1764.8856
+  },
+  {
+   "pool": "FupLzM7x6wk2VjxrxySGXcmrAwmYLa9vfdL1VyEaoiRZ",
+   "token": "28bkprwEYy8k1wtpJ2ysQ8A6b8zZG4mYrtGcQmVmpump",
+   "symbol": "Samantha",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:40Z",
+   "reserve_usd": 1344.044
+  },
+  {
+   "pool": "5b6cwsmmM7EXS2FbUMKfpf8iFvqC5iAmdZz4hWT8sRqP",
+   "token": "3GGPAWqRzTxUWAcoeDkYVULoUNaPDfRmk51GXgt7pump",
+   "symbol": "Pikku",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:38Z",
+   "reserve_usd": 1367.0732
+  },
+  {
+   "pool": "B4ZXmpTGUtYTudz5UTra6xLhzVHD2XzkPLK4UxzJeqKH",
+   "token": "E4Lwwav3QMc1EKMvidw88g8vZCrSyZ4xawnKQHrQrjEA",
+   "symbol": "Dusty",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:38Z",
+   "reserve_usd": 840.1291
+  },
+  {
+   "pool": "9ExJWoDvnYtwQJkHRko8cWudt8Hi1MgGkDDFwGHbhc6E",
+   "token": "6ipxKEeHh9zY7NXfZKRqJQjY1DSFesxPkvfD82Qqpump",
+   "symbol": "kfc",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:38Z",
+   "reserve_usd": 37.514
+  },
+  {
+   "pool": "BQF6bDxvQa6JkqwCTJaXdReugXQnxDfUH4qQjfaZGv1x",
+   "token": "sWxNdzGaZzqft5eMtQ7s968saDdtvBvEq78wUFWpump",
+   "symbol": "OTTER",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:36Z",
+   "reserve_usd": 1600.6057
+  },
+  {
+   "pool": "Gv1qWBEATnGPpLYrbkzLf4wu72FroT8QSLiAVuMNyZ4p",
+   "token": "ET2iPAtYvwGZ1zfGroNonFKXMursEfpYzowQCqP3pump",
+   "symbol": "wind",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:36Z",
+   "reserve_usd": 1503.4887
+  },
+  {
+   "pool": "3wBAv6zu2FxFMcaNCemptFCEtJTABdxjx6a1ejnBv751",
+   "token": "85omTRLWSR3p2DfarfB91a66uJc3PFL5U3Y3CY4EfC1A",
+   "symbol": "TRUSTJAK",
+   "dex": "meteora-dbc",
+   "dex_name": "Meteora DBC",
+   "created_at": "2026-12-08T09:29:30Z",
+   "reserve_usd": 21904.5363
+  },
+  {
+   "pool": "FzRhcmCuwuCZtN4HNrjvkQhQc48ZFDEtmbM8ffGHdjvL",
+   "token": "9Uggwk7Ez5xbXH2jydozvWaT23ciP4sZbPwHJVhLpump",
+   "symbol": "CTB",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:25Z",
+   "reserve_usd": 0
+  },
+  {
+   "pool": "4FBsPF1rt1mdxA8ZVUvxn9ssin1f3gsXkYtArbLCGYGk",
+   "token": "29EQVx7pwj8y3ZZEoj8k81R9upXn9Js5zSwconWoZ7cm",
+   "symbol": "FMUSK",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:29:24Z",
+   "reserve_usd": 9.135
+  },
+  {
+   "pool": "Ghgo7T6HAT4guvFfxUdSPTaRt3ukQNo1DrqgEiskrsej",
+   "token": "BGNrNC9ubzATj4czqqADyyUyCZpbdK6r3ya6uDgjpump",
+   "symbol": "STRN",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:20Z",
+   "reserve_usd": 1339.6449
+  },
+  {
+   "pool": "9vZ56F1FVwYhpHXT7usNUvQF9p6ELATDhk2LzPai1NCk",
+   "token": "2zEu9WdZQU1TbUeJRjCS3XoUuumqTnnimuFtVyBL1zqV",
+   "symbol": "TRUSTJAK",
+   "dex": "meteora-damm-v2",
+   "dex_name": "Meteora DAMM V2",
+   "created_at": "2026-12-08T09:29:16Z",
+   "reserve_usd": 1.3706
+  },
+  {
+   "pool": "46XS2FLnMFHfDJGvF6PxQvC2XyrNTAe5YncXXTfEqLYs",
+   "token": "S5v3YnyjmRD7mbA9JHJBRYKuquohkg3AMRnVF58pump",
+   "symbol": "WONDER",
+   "dex": "pumpswap",
+   "dex_name": "PumpSwap",
+   "created_at": "2026-12-08T09:29:14Z",
+   "reserve_usd": 5768.5882
+  },
+  {
+   "pool": "HsoWjGsvVGDCXzUgfG7EV2J8cRne8rVWf9auVbebvnBP",
+   "token": "AyGX4MvHojUpfBSyyDUA5konQVZsptj5qmJfe7gcpump",
+   "symbol": "Lone",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:13Z",
+   "reserve_usd": 1166.5574
+  },
+  {
+   "pool": "5eefaAk4uYhXxpYdg8PDoao2R8kNptdwa7y3CPgy35mu",
+   "token": "HYtkfsxwPyhcMhBHBqbDtreX2KRHmZrPdF9MvEnDpump",
+   "symbol": "Jjaltoon",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:12Z",
+   "reserve_usd": 1378.1084
+  },
+  {
+   "pool": "26RtkV6gcicVKq23LFXb1bN89ZMS5WHnjqBmHyBxVkHy",
+   "token": "8NbM2B2axZPpBA7PUZEbPA1HAj4xUXSDihSiUS3fpump",
+   "symbol": "Lone",
+   "dex": "pump-fun",
+   "dex_name": "Pump.fun",
+   "created_at": "2026-12-08T09:29:09Z",
+   "reserve_usd": 997.0003
+  }
+ ],
+ "checks": {}
+}
