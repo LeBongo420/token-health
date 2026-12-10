@@ -1417,5 +1417,104 @@
    "reserve_usd": 1337.7065
   }
  ],
- "checks": {}
+ "checks": {
+  "1d": {
+   "checked_at": "2026-12-10T09:33:02.413Z",
+   "age_days": 1,
+   "summary": {
+    "total": {
+     "dex": "all",
+     "name": "All launches",
+     "n": 157,
+     "trading": 43,
+     "liquid": 2,
+     "graduated": 13,
+     "gradKnown": 147,
+     "missing": 0
+    },
+    "byLaunchpad": [
+     {
+      "dex": "pump-fun",
+      "name": "Pump.fun",
+      "n": 132,
+      "trading": 23,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 132,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-damm-v2",
+      "name": "Meteora DAMM V2",
+      "n": 10,
+      "trading": 8,
+      "liquid": 1,
+      "graduated": 6,
+      "gradKnown": 7,
+      "missing": 0
+     },
+     {
+      "dex": "pumpswap",
+      "name": "PumpSwap",
+      "n": 5,
+      "trading": 5,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 1,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-dbc",
+      "name": "Meteora DBC",
+      "n": 5,
+      "trading": 5,
+      "liquid": 0,
+      "graduated": 5,
+      "gradKnown": 5,
+      "missing": 0
+     },
+     {
+      "dex": "raydium-launchlab",
+      "name": "Raydium Launchlab",
+      "n": 2,
+      "trading": 1,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 2,
+      "missing": 0
+     },
+     {
+      "dex": "orca",
+      "name": "Orca",
+      "n": 1,
+      "trading": 1,
+      "liquid": 1,
+      "graduated": 0,
+      "gradKnown": 0,
+      "missing": 0
+     },
+     {
+      "dex": "raydium-clmm",
+      "name": "Raydium (CLMM)",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 0,
+      "missing": 0
+     },
+     {
+      "dex": "raydium",
+      "name": "Raydium",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 0,
+      "missing": 0
+     }
+    ]
+   }
+  }
+ }
 }

@@ -1309,5 +1309,84 @@
    "reserve_usd": 997.0003
   }
  ],
- "checks": {}
+ "checks": {
+  "1d": {
+   "checked_at": "2026-12-10T09:32:39.566Z",
+   "age_days": 2,
+   "summary": {
+    "total": {
+     "dex": "all",
+     "name": "All launches",
+     "n": 145,
+     "trading": 2,
+     "liquid": 2,
+     "graduated": 12,
+     "gradKnown": 132,
+     "missing": 0
+    },
+    "byLaunchpad": [
+     {
+      "dex": "pump-fun",
+      "name": "Pump.fun",
+      "n": 122,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 3,
+      "gradKnown": 122,
+      "missing": 0
+     },
+     {
+      "dex": "pumpswap",
+      "name": "PumpSwap",
+      "n": 15,
+      "trading": 2,
+      "liquid": 1,
+      "graduated": 4,
+      "gradKnown": 4,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-damm-v2",
+      "name": "Meteora DAMM V2",
+      "n": 5,
+      "trading": 0,
+      "liquid": 1,
+      "graduated": 3,
+      "gradKnown": 4,
+      "missing": 0
+     },
+     {
+      "dex": "bags-fm",
+      "name": "Bags.fm",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 1,
+      "missing": 0
+     },
+     {
+      "dex": "raydium",
+      "name": "Raydium",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 0,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-dbc",
+      "name": "Meteora DBC",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 1,
+      "missing": 0
+     }
+    ]
+   }
+  }
+ }
 }
