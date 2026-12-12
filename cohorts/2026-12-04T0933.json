@@ -1480,5 +1480,94 @@
    "reserve_usd": 0.00000926120279415146
   }
  ],
- "checks": {}
+ "checks": {
+  "7d": {
+   "checked_at": "2026-12-12T09:33:03.888Z",
+   "age_days": 8,
+   "summary": {
+    "total": {
+     "dex": "all",
+     "name": "All launches",
+     "n": 164,
+     "trading": 0,
+     "liquid": 2,
+     "graduated": 12,
+     "gradKnown": 150,
+     "missing": 0
+    },
+    "byLaunchpad": [
+     {
+      "dex": "pump-fun",
+      "name": "Pump.fun",
+      "n": 138,
+      "trading": 0,
+      "liquid": 1,
+      "graduated": 1,
+      "gradKnown": 138,
+      "missing": 0
+     },
+     {
+      "dex": "pumpswap",
+      "name": "PumpSwap",
+      "n": 10,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 1,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-damm-v2",
+      "name": "Meteora DAMM V2",
+      "n": 9,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 5,
+      "gradKnown": 5,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-dbc",
+      "name": "Meteora DBC",
+      "n": 4,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 4,
+      "gradKnown": 4,
+      "missing": 0
+     },
+     {
+      "dex": "bags-fm",
+      "name": "Bags.fm",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 1,
+      "missing": 0
+     },
+     {
+      "dex": "orca",
+      "name": "Orca",
+      "n": 1,
+      "trading": 0,
+      "liquid": 1,
+      "graduated": 0,
+      "gradKnown": 0,
+      "missing": 0
+     },
+     {
+      "dex": "stonkfun",
+      "name": "StonkFun",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 1,
+      "missing": 0
+     }
+    ]
+   }
+  }
+ }
 }

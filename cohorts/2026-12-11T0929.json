@@ -1327,5 +1327,104 @@
    "reserve_usd": 0.0007556352163
   }
  ],
- "checks": {}
+ "checks": {
+  "1d": {
+   "checked_at": "2026-12-12T09:33:42.274Z",
+   "age_days": 1,
+   "summary": {
+    "total": {
+     "dex": "all",
+     "name": "All launches",
+     "n": 147,
+     "trading": 17,
+     "liquid": 2,
+     "graduated": 9,
+     "gradKnown": 139,
+     "missing": 0
+    },
+    "byLaunchpad": [
+     {
+      "dex": "pump-fun",
+      "name": "Pump.fun",
+      "n": 128,
+      "trading": 8,
+      "liquid": 0,
+      "graduated": 1,
+      "gradKnown": 128,
+      "missing": 0
+     },
+     {
+      "dex": "pumpswap",
+      "name": "PumpSwap",
+      "n": 8,
+      "trading": 4,
+      "liquid": 0,
+      "graduated": 3,
+      "gradKnown": 3,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-damm-v2",
+      "name": "Meteora DAMM V2",
+      "n": 4,
+      "trading": 2,
+      "liquid": 1,
+      "graduated": 2,
+      "gradKnown": 3,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-dbc",
+      "name": "Meteora DBC",
+      "n": 2,
+      "trading": 1,
+      "liquid": 0,
+      "graduated": 2,
+      "gradKnown": 2,
+      "missing": 0
+     },
+     {
+      "dex": "orca",
+      "name": "Orca",
+      "n": 2,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 0,
+      "missing": 0
+     },
+     {
+      "dex": "moonit",
+      "name": "Moonit",
+      "n": 1,
+      "trading": 0,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 1,
+      "missing": 0
+     },
+     {
+      "dex": "stonkfun",
+      "name": "StonkFun",
+      "n": 1,
+      "trading": 1,
+      "liquid": 0,
+      "graduated": 0,
+      "gradKnown": 1,
+      "missing": 0
+     },
+     {
+      "dex": "meteora-dlmm-pro",
+      "name": "Meteora DLMM Pro",
+      "n": 1,
+      "trading": 1,
+      "liquid": 1,
+      "graduated": 1,
+      "gradKnown": 1,
+      "missing": 0
+     }
+    ]
+   }
+  }
+ }
 }
